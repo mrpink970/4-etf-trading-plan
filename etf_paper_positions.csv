@@ -1,1 +1,2 @@
 ticker,regime,entry_date,entry_price,shares,highest_price,trailing_stop,rank_score_at_entry
+SOXL,bull,2026-12-04,40.33,5,40.75,35.86,-8.4747
