@@ -1,1 +1,2 @@
 ticker,regime,entry_date,entry_price,shares,highest_price,trailing_stop,rank_score_at_entry
+SOXL,bull,2026-12-24,39.45,4,40.6,35.728,-7.5238
